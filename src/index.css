@@ -1,0 +1,64 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+/* Dark Theme */
+
+:root,
+[data-theme="dark"] {
+  --bg-color: #030b18;
+  --text-color: #ffffff;
+  --card-color: #0b1728;
+  --border-color: #1d2b40;
+  --secondary-text: #a7b2c3;
+}
+
+/* Light Theme */
+
+[data-theme="light"] {
+  --bg-color: #f5f7fb;
+  --text-color: #101828;
+  --card-color: #ffffff;
+  --border-color: #dce3ec;
+  --secondary-text: #667085;
+}
+
+/* Global Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: #00bfff;
+  color: #030b18;
+}
+
